@@ -34,7 +34,7 @@ export default function RootLayout() {
   }, []);
 
   useEffect(() => {
-    if (isLoggedIn === false) {
+    if (1 == 1) {
       router.replace("/welcome");
     }
   }, [isLoggedIn, router]);
