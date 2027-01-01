@@ -15,6 +15,13 @@ export default function TabLayout() {
           md="home"
         />
       </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="scan">
+        <NativeTabs.Trigger.Label>Scan</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon
+          sf={{ default: 'doc.viewfinder', selected: 'doc.viewfinder.fill' }}
+          md="barcode_scanner"
+        />
+      </NativeTabs.Trigger>
       <NativeTabs.Trigger name="map">
         <NativeTabs.Trigger.Label>Map</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon
